@@ -8,7 +8,7 @@ Even though his connection measured well (400 Mbps download, 160 Mbps upload) an
 
 The goal of this project is to **collect detailed connection data and monitor network stability** over time, to analyze latency spikes, high-latency events, and packet losses.
 
-<img src="figure_7.png" alt="Live Ping Chart App Running" width="500"/>
+<img src="Figure_7.png" alt="Live Ping Chart App Running" width="500"/>
 
 ---
 
