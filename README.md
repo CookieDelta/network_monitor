@@ -1,10 +1,14 @@
 # Real-Time TCP Ping with Visualization and Historical Logging
+
+
 ## Description
 
 This script was born from a real scenario: a friend experienced connection issues while playing multiplayer games in GT7.  
 Even though his connection measured well (400 Mbps download, 160 Mbps upload) and NAT2, he still suffered disconnections.  
 
 The goal of this project is to **collect detailed connection data and monitor network stability** over time, to analyze latency spikes, high-latency events, and packet losses.
+
+<img src="figure_7.png" alt="Live Ping Chart App Running" width="500"/>
 
 ---
 
